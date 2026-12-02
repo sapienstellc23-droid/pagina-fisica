@@ -1897,5 +1897,191 @@ const bancoPreguntas = {
                 ]
             }
         ]
-    }
+    },
+    10: {
+          introLab: "Esta sesión de laboratorio se dedica al análisis riguroso de las dos condiciones de equilibrio de los cuerpos rígidos: el equilibrio traslacional (suma de fuerzas igual a cero) y el equilibrio rotacional (suma de torques igual a cero). A través de tableros de fuerzas, máquinas simples, palancas y sistemas articulados, se comprobarán experimentalmente las ecuaciones vectoriales de la estática.",
+          objGeneral: "Analizar experimentalmente las condiciones fundamentales del equilibrio estático de partículas y cuerpos rígidos mediante montajes prácticos de fuerzas concurrentes, torques y máquinas simples.",
+          videos: [
+              {
+                  id: "10-01",
+                  titulo: "10-01 Tablero de fuerzas",
+                  tema: "Equilibrio traslacional de fuerzas coplanares concurrentes.",
+                  objetivoVideo: "Demostrar experimentalmente la condición de equilibrio estático mediante la anulación vectorial de las tensiones concurrentes sobre un anillo central.",
+                  preguntas: [
+                      {
+                          pregunta: "¿Qué condición vectorial y matemática debe satisfacer la suma de tensiones para que el anillo central permanezca en reposo absoluto?",
+                          opciones: [
+                              "Todas las tensiones aplicadas deben ser de magnitud exactamente idéntica y mantener una separación angular simétrica perfecta.",
+                              "La suma vectorial de todas las fuerzas o tensiones coplanares aplicadas sobre el anillo debe ser estrictamente igual al vector nulo (∑F = 0).",
+                              "El producto cruz de las componentes espaciales de la fuerza resultante debe igualar al peso absoluto total del anillo metálico central.",
+                              "La sumatoria aritmética o escalar de los valores numéricos de cada hilo debe resultar cero para satisfacer el estado estático inercial plano."
+                          ],
+                          correcta: 1,
+                          justificacion: "Para que una partícula o anillo esté en equilibrio traslacional (a = 0), la fuerza neta que actúa sobre él debe anularse vectorialmente: ∑F = 0, lo cual equivale en el plano a ∑F_x = 0 y ∑F_y = 0."
+                      },
+                      {
+                          pregunta: "¿Cómo se redistribuyen las componentes ortogonales de tensión si se altera la posición angular de una de las poleas en el tablero?",
+                          opciones: [
+                              "Se modifican las proyecciones ortogonales (seno y coseno) de esa tensión en los ejes x e y, lo que rompe el equilibrio y obliga a reajustar las demás fuerzas o ángulos para volver a sumar cero.",
+                              "Las componentes se mantienen constantes siempre que la masa colgada no varíe, ya que la tensión de la cuerda es inmune a las modificaciones de su orientación direccional.",
+                              "La componente ortogonal de mayor magnitud absorbe todo el peso, anulando instantáneamente a las poleas restantes de acuerdo al principio rotacional de superposición.",
+                              "El cambio de ángulo invierte los signos de todas las proyecciones trasladando el baricentro asimétrico del anillo hasta que impacta los bordes metálicos de contención."
+                          ],
+                          correcta: 0,
+                          justificacion: "Cada tensión se descompone como T_x = T cos θ y T_y = T sen θ. Al cambiar el ángulo θ de una polea, varían sus componentes en x e y, alterando la suma vectorial ∑F y exigiendo un nuevo balance para restablecer ∑F_x = 0 y ∑F_y = 0."
+                      }
+                  ]
+              },
+              {
+                  id: "10-04",
+                  titulo: "10-04 Ventaja de una polea",
+                  tema: "Ventaja mecánica y distribución de cargas en sistemas de poleas fijas y móviles.",
+                  objetivoVideo: "Medir cuantitativamente la reducción en la fuerza de tracción requerida para sostener una carga pesada mediante arreglos de poleas.",
+                  preguntas: [
+                      {
+                          pregunta: "¿Cuál es la ventaja mecánica ideal de una polea móvil individual en comparación con una polea fija de soporte?",
+                          opciones: [
+                              "Ambas poleas exhiben la misma ventaja mecánica, ya que operan bajo tensiones idénticas sin alterar perfiles de fuerza en reposo estático prolongado.",
+                              "La polea móvil ideal divide a la mitad la fuerza de tracción necesaria para sostener la carga (ventaja mecánica de 2), mientras que la polea fija únicamente invierte la dirección de la fuerza aplicada (ventaja mecánica de 1).",
+                              "La polea móvil elimina la aceleración de la gravedad (g), reduciendo el esfuerzo a un valor infinitesimal no disipativo sobre los rodajes de tracción.",
+                              "La polea fija multiplica la fuerza de entrada por el cuadrado del espesor del hilo, superando contundentemente a la móvil en capacidades elevadoras."
+                          ],
+                          correcta: 1,
+                          justificacion: "En una polea fija ideal, T = W (ventaja mecánica VM = W/T = 1), solo cambia la dirección de la fuerza. En una polea móvil ideal, dos segmentos de cuerda soportan el peso (2T = W), por lo que T = W/2 y VM = 2."
+                      },
+                      {
+                          pregunta: "¿Cómo se relaciona la disminución en la fuerza aplicada con el aumento en la longitud de cuerda que debe ser recogida para elevar la carga?",
+                          opciones: [
+                              "Actúan de forma totalmente aleatoria, ya que en el mundo de las poleas reales se transgrede frecuentemente el teorema unificado inercial del movimiento por roces elásticos dinámicos.",
+                              "Muestran una proporcionalidad de origen térmico donde la cuerda cede y se alarga asintóticamente absorbiendo el estrés mecánico traccional aplicado longitudinalmente sin beneficio real en la fuerza inercial aplicada sobre masas de prueba compactas en laboratorio.",
+                              "Según el principio de conservación del trabajo y la energía mecánica (W = F·d), al reducir a la mitad la fuerza necesaria para elevar una carga, el operario debe recoger forzosamente el doble de distancia de cuerda.",
+                              "Al exigir menos tracción manual a lo largo de las poleas, la cuerda se contrae y reduce consecuentemente el metraje recogido debido a las holguras en la línea elástica inercial tensa de prueba."
+                          ],
+                          correcta: 2,
+                          justificacion: "En un sistema ideal conservativo, el trabajo de entrada iguala al trabajo de salida: F_ent · d_ent = W · h. Si F_ent = W/2, entonces d_ent = 2h; se reduce la fuerza a la mitad a cambio de recoger el doble de longitud de cuerda."
+                      }
+                  ]
+              },
+              {
+                  id: "10-07",
+                  titulo: "10-07 Palancas",
+                  tema: "Ley de la palanca y equilibrio de torques respecto a un punto de apoyo.",
+                  objetivoVideo: "Comprobar la condición de equilibrio rotacional variando la posición del fulcro y los brazos de palanca de la fuerza aplicada y la resistencia.",
+                  preguntas: [
+                      {
+                          pregunta: "¿Cómo define el producto de la fuerza por su brazo de momento la condición de balance rotacional en una palanca de primer género?",
+                          opciones: [
+                              "Exige que el brazo de palanca mantenga vibraciones asimétricas armónicas para cancelar la rigidez estructural originada por cuerpos densos colocados en extremos diametralmente contrarios.",
+                              "Establece que, para lograr el equilibrio perfecto, el torque (fuerza por su distancia perpendicular al fulcro) generado en sentido horario debe ser exactamente equivalente y opuesto al torque de sentido antihorario.",
+                              "Impone que las masas a los lados guarden obligatoria y estricta correspondencia simétrica de longitud anulando cualquier cálculo derivado del momento de una fuerza paralela cruzada transversal ortogonal neutra inercial estable firme rígida fija central única ideal idealizada idealmente nivelada compensada.",
+                              "Indica que la adición vectorial de todas las cotas métricas debe ofrecer por resultado exacto un escalar puro desprovisto de masa gravitacional libre suelta en plano neutro."
+                          ],
+                          correcta: 1,
+                          justificacion: "En equilibrio rotacional respecto al fulcro (∑τ = 0), la suma de torques antihorarios iguala a la de torques horarios: F₁·r₁ = F₂·r₂, donde r es la distancia perpendicular desde el fulcro hasta la línea de acción de cada fuerza."
+                      },
+                      {
+                          pregunta: "¿Qué ventaja o desventaja mecánica caracteriza a las palancas de tercer género donde la fuerza motriz se aplica entre el fulcro y la resistencia?",
+                          opciones: [
+                              "Poseen una descomunal ventaja mecánica capaz de multiplicar a gran escala la fuerza de entrada, consolidándolas para mover masas monumentales extremas pesadas estáticas inertes.",
+                              "Ostentan propiedades neutras, operando como sólidos de agarre puro que ignoran longitudes o distancias respecto del tornillo pivote que oficie de unión en las maderas lisas acopladas horizontalmente apoyadas simétricamente en balanzas comunes mecánicas análogas estándar simples rectas y estables inerciales.",
+                              "Tienen la desventaja evidente de exigir una fuerza motriz muy superior al valor de la carga final (ventaja mecánica menor a 1), pero ofrecen la ganancia y ventaja innegable de incrementar la amplitud, la distancia y la velocidad de desplazamiento del extremo libre y operativo.",
+                              "Condensan la energía potencial albergada en sus centros baricéntricos extirpando la fricción y operando en equilibrios ingrávidos indiferentes exentos del vector normal."
+                          ],
+                          correcta: 2,
+                          justificacion: "En una palanca de tercer género, el brazo de la fuerza motriz es menor que el de la resistencia (r_F < r_R). Por F·r_F = R·r_R, se requiere F > R (VM < 1), pero el extremo de la resistencia recorre mayor distancia y velocidad angular proporcionalmente mayor."
+                      }
+                  ]
+              },
+              {
+                  id: "10-10",
+                  titulo: "10-10 Barra de torques",
+                  tema: "Equilibrio rotacional con múltiples fuerzas no perpendiculares.",
+                  objetivoVideo: "Calcular y medir los momentos de fuerza ejercidos por pesos suspendidos a lo largo de una barra rígida horizontal articulada.",
+                  preguntas: [
+                      {
+                          pregunta: "¿Por qué es imprescindible considerar la componente perpendicular de la fuerza al calcular el torque efectivo sobre la barra?",
+                          opciones: [
+                              "Porque el empuje en diagonal introduce fracturas de corte por pandeo excesivo invalidando la solidez de las tablas calibradas uniformemente.",
+                              "Porque las fuerzas de compresión lateral repelen de facto toda proyección tridimensional incrementando perimetralmente la rotación del centroide.",
+                              "Porque las leyes inerciales básicas solo aplican en ángulos ortogonales mayores a ochenta grados sobre perfiles geométricos sólidos regulares nivelados sin imperfecciones rugosas disipativas mecánicas estructurales complejas transversas oscilantes o vibracionales asimétricas acústicas acopladas resonantes variables elásticas puras estables firmes.",
+                              "Porque las componentes orientadas paralelamente a la barra se limitan a empujar o jalar directamente contra el eje sin generar brazo de palanca ni tendencia rotacional alguna, mientras que solo la porción verdaderamente perpendicular al radio puede provocar giro."
+                          ],
+                          correcta: 3,
+                          justificacion: "La magnitud del torque es τ = r F sen φ = r F_⊥. La componente paralela a la barra (F_∥ = F cos φ) pasa por el pivote o a lo largo del brazo sin producir tendencia rotacional, mientras que F_⊥ = F sen φ es la que genera el momento."
+                      },
+                      {
+                          pregunta: "¿Cómo influye la elección del punto de referencia (eje de momentos) al formular la ecuación de equilibrio de la barra?",
+                          opciones: [
+                              "Elegir el baricentro es un requisito sine qua non sin el cual se incorporan ruidos sísmicos y torques erráticos incontrolables deformando la regla inercialmente libre de ensayos de laboratorio estático estándar.",
+                              "Seleccionar astutamente el eje de momentos directamente encima del punto de aplicación de una fuerza problemática o desconocida permite que su brazo sea cero y quede algebraicamente anulada, simplificando así de forma notable la solución matemática, dado que el sistema igual estará sumando torques en equilibrio respecto a cualquier pivote.",
+                              "Condena la ecuación a resultados imaginarios al ignorar la refracción gravitatoria ejercida sobre pivotes que deambulen fuera del núcleo centroide de oscilación pura traslacional paralela neutra.",
+                              "Determina de forma exponencial el margen de torques elásticos cruzados provocando lecturas desequilibradas y descompuestas de los empujes normales repelentes transversales paralelos."
+                          ],
+                          correcta: 1,
+                          justificacion: "Cuando un cuerpo rígido está en equilibrio estático (∑F = 0 y ∑τ = 0), la suma de torques es cero respecto a cualquier punto. Situar el pivote de cálculo sobre una fuerza desconocida hace r = 0 para ella, eliminándola de la ecuación de momentos."
+                      }
+                  ]
+              },
+              {
+                  id: "10-13",
+                  titulo: "10-13 Rueda de torques",
+                  tema: "Cancelación de torques en poleas concéntricas de radios escalonados.",
+                  objetivoVideo: "Validar matemáticamente la suma nula de momentos emparejando fuerzas desiguales aplicadas a distintos radios de una misma polea escalonada.",
+                  preguntas: [
+                      {
+                          pregunta: "¿Por qué una pesa de 500 g colocada a un radio de 20 cm equilibra perfectamente a una pesa de 1000 g situada a un radio de 10 cm?",
+                          opciones: [
+                              "Porque la gravedad disminuye simétricamente conforme nos distanciamos del cubo central estabilizador suprimiendo el desbalance.",
+                              "Porque bajo la ley universal del momento de una fuerza para sostener balance rotacional, basta con que los torques concéntricos a ambos flancos se igualen; aquí 500 multiplicados por 20 resultan la idéntica magnitud que 1000 por 10.",
+                              "Porque actúan poleas de doble compensación estática frenando la masa de mayor volumen e inyectando impulso aerodinámico inercial extra al peso diminuto distante.",
+                              "Porque el momento centrípeto angular presiona el peso masivo fuertemente reduciendo a la mitad su impacto de giro inercial hacia abajo perpendicular absoluto local constante rígido mudo ciego en el cenit final simétrico neutro estable plano."
+                          ],
+                          correcta: 1,
+                          justificacion: "El torque producido por cada peso tangencial es τ = F·r = (m·g)·r. Con g constante, τ₁ = (500 g)·g·(20 cm) = 10 000 g·cm·g y τ₂ = (1000 g)·g·(10 cm) = 10 000 g·cm·g; al ser iguales y opuestos, ∑τ = 0."
+                      },
+                      {
+                          pregunta: "¿Qué ocurriría con el estado de rotación del disco si ambas cargas se desplazan simultáneamente a radios mayores en una proporción no simétrica?",
+                          opciones: [
+                              "El equipo asimilará las diferencias relocalizando la tensión inercial y restituyendo su balance por efecto de la fricción cinética residual atrapada concéntricamente en el rodaje.",
+                              "El soporte perderá la simetría multiplicando a infinito los errores inerciales provocando traslaciones elípticas violentas al romperse el disco central y expulsar poleas libremente radiales transversas caóticas irregulares descentradas.",
+                              "Al carecer de proporcionalidad equilibrada (τ_antihorario ≠ τ_horario), la condición estática inercial se rompería inevitablemente causando que el disco comience a rotar acelerando con fuerza a favor de aquel vector que haya acumulado un torque neto de mayor supremacía y dominancia.",
+                              "Permanecerá mudo y estable siempre y cuando los hilos soporten los jalones ortogonales y paralelos a la constante gravitacional paralela nivelada libre recta base soporte chasis maderero estructural perimetral exterior liso encerado suave pulido equilibrado con contrapesos plomados plomos de pesca sumergidos."
+                          ],
+                          correcta: 2,
+                          justificacion: "Si los nuevos radios r₁' y r₂' no mantienen m₁ r₁' = m₂ r₂', aparece un torque neto no nulo ∑τ = Iα ≠ 0, provocando que el disco acelere angularmente en sentido del mayor momento."
+                      }
+                  ]
+              },
+              {
+                  id: "10-18",
+                  titulo: "10-18 Fuerzas en una escalera",
+                  tema: "Equilibrio estático completo de un cuerpo rígido apoyado con fricción.",
+                  objetivoVideo: "Analizar la interacción entre las fuerzas normales, de gravedad y de fricción en la base y la pared para evitar el deslizamiento de una escalera inclinada.",
+                  preguntas: [
+                      {
+                          pregunta: "¿Por qué el riesgo de deslizamiento de la escalera se incrementa a medida que una persona asciende hacia los peldaños superiores?",
+                          opciones: [
+                              "Porque al avanzar la masa humana hacia arriba, también asciende el centro gravitacional extendiendo considerablemente el brazo de palanca del peso, el cual genera un torque que empuja cada vez con más brutalidad la pared, requiriendo un incremento idéntico de fricción estática a nivel de suelo para evitar que sus bases patinen sin remedio.",
+                              "Porque al subir, la inercia angular disipa los encajes y reduce drásticamente el peso directo en base aniquilando las normales vectoriales necesarias de estabilidad general estática en planos pulidos encerados sin rozamiento profundo texturado elástico tenso fuerte constante.",
+                              "Porque transgrede los ángulos geométricos enclavados provocando descargas elásticas dinámicas oscilantes asimétricas acústicas resonantes variables complejas transversas de compresión en las gomas zapatas bases inferiores de contacto plano ortogonal neutro estático firme duro.",
+                              "Porque las paredes lisas no devuelven normales vectoriales estáticas, forzando a la componente gravitacional del sujeto a transitar por canales de roce atmosférico que elevan la estructura de forma lateral cruzada asimétrica forzada mecánicamente inestable caótica sin control manual posible."
+                          ],
+                          correcta: 0,
+                          justificacion: "Al subir una persona por la escalera, aumenta la distancia horizontal desde la base hasta el peso total, incrementando el torque horario alrededor de la base. Para mantener ∑τ = 0, debe crecer la normal en la pared N_pared y, por ∑F_x = 0, la fricción estática f_s en el suelo (hasta su límite μ_s N_suelo)."
+                      },
+                      {
+                          pregunta: "¿Qué papel desempeña la fuerza de fricción estática en el suelo para contrarrestar la fuerza normal horizontal ejercida por la pared lisa?",
+                          opciones: [
+                              "Solo funciona absorbiendo impactos de compresión paralela al vector piso, desestimando enteramente cualquier reacción de corte longitudinal y permitiendo derrapes estéticos controlados visuales lentos inerciales inofensivos.",
+                              "Refleja como resorte térmico a la normal inferior propulsando al armazón de regreso logrando separarlo milimétricamente del muro pulido vertical para evadir los roces cinéticos parásitos nulos ciegos oscuros estáticos neutros regulares nivelados geométricos matemáticos teóricos ideales irreales.",
+                              "Cumple una función secundaria al carecer de vectores aplicados perpendiculares; los equilibrios inerciales asimétricos confían el rescate puramente al torque gravitacional rotacional angular estricto y exacto matemáticamente calculado de ante mano por el teorema baricéntrico centroide transversal de estática plana elemental libre.",
+                              "Juega el papel más vital del montaje al presentarse como la única e insustituible fuerza orientada de manera horizontal (en la base) con la capacidad de confrontar y equilibrar milimétricamente el empuje lateral opuesto de rechazo expedido desde el muro liso sin agarres."
+                          ],
+                          correcta: 3,
+                          justificacion: "Si la pared es lisa (sin fricción vertical), la única fuerza horizontal que puede equilibrar la reacción normal de la pared N_pared es la fuerza de fricción estática f_s en el suelo (∑F_x = f_s - N_pared = 0). Si f_s alcanza su máximo μ_s N_suelo y no basta, la base desliza."
+                      }
+                  ]
+              }
+          ]
+      }
 };

@@ -773,8 +773,8 @@
             /* =========================================
                FIX DE CONTRASTE PARA EL MODAL DE DETALLE (DOCENTE)
                ========================================= */
-            
-            /* 1. El contenedor principal del modal ya usa var(--panel-bg), pero 
+
+            /* 1. El contenedor principal del modal ya usa var(--panel-bg), pero
                   nos aseguramos de que el texto por defecto sea claro en temas oscuros. */
             body.theme-dark-purple .modal-content,
             body.theme-dark-gray .modal-content {
@@ -782,18 +782,32 @@
             }
 
             /* 2. El bloque de feedback del alumno (fondo gris claro en temas claros) */
-            body.theme-dark-purple #modal-student-body div[style*="background: #f8fafc"],
-            body.theme-dark-gray #modal-student-body div[style*="background: #f8fafc"] {
-                background-color: var(--panel-alt) !important; /* Cambia el fondo claro por el oscuro del tema */
+            body.theme-dark-purple
+                #modal-student-body
+                div[style*="background: #f8fafc"],
+            body.theme-dark-gray
+                #modal-student-body
+                div[style*="background: #f8fafc"] {
+                background-color: var(
+                    --panel-alt
+                ) !important; /* Cambia el fondo claro por el oscuro del tema */
                 color: #f8fafc !important;
                 border-left-color: var(--accent-teacher) !important;
             }
 
             /* 3. Las tarjetas de preguntas (fondo #fff en temas claros) */
-            body.theme-dark-purple #modal-student-body div[style*="background:#fff"],
-            body.theme-dark-gray #modal-student-body div[style*="background:#fff"],
-            body.theme-dark-purple #modal-student-body div[style*="background: #fff"],
-            body.theme-dark-gray #modal-student-body div[style*="background: #fff"] {
+            body.theme-dark-purple
+                #modal-student-body
+                div[style*="background:#fff"],
+            body.theme-dark-gray
+                #modal-student-body
+                div[style*="background:#fff"],
+            body.theme-dark-purple
+                #modal-student-body
+                div[style*="background: #fff"],
+            body.theme-dark-gray
+                #modal-student-body
+                div[style*="background: #fff"] {
                 background-color: var(--panel-alt) !important;
                 border-color: var(--border-soft) !important;
             }
@@ -812,81 +826,90 @@
 
             /* 5. Los recuadros de las opciones (A, B, C, D) que usan colores pastel */
             /* Mantenemos el color de fondo pastel, pero oscurecemos el texto para que se lea */
-            body.theme-dark-purple #modal-student-body div[style*="background:#dcfce7"],
-            body.theme-dark-gray #modal-student-body div[style*="background:#dcfce7"] {
+            body.theme-dark-purple
+                #modal-student-body
+                div[style*="background:#dcfce7"],
+            body.theme-dark-gray
+                #modal-student-body
+                div[style*="background:#dcfce7"] {
                 color: #166534 !important; /* Verde oscuro legible sobre fondo verde claro */
             }
-            body.theme-dark-purple #modal-student-body div[style*="background:#fee2e2"],
-            body.theme-dark-gray #modal-student-body div[style*="background:#fee2e2"] {
+            body.theme-dark-purple
+                #modal-student-body
+                div[style*="background:#fee2e2"],
+            body.theme-dark-gray
+                #modal-student-body
+                div[style*="background:#fee2e2"] {
                 color: #991b1b !important; /* Rojo oscuro legible sobre fondo rojo claro */
             }
-            
+
             /* 6. Los textos de las justificaciones */
-            body.theme-dark-purple #modal-student-body div[style*="color: #1e3a8a"],
-            body.theme-dark-gray #modal-student-body div[style*="color: #1e3a8a"] {
+            body.theme-dark-purple
+                #modal-student-body
+                div[style*="color: #1e3a8a"],
+            body.theme-dark-gray
+                #modal-student-body
+                div[style*="color: #1e3a8a"] {
                 color: #93c5fd !important; /* Azul claro para temas oscuros */
             }
 
             /* =========================================
                FIX GLOBAL DE CONTRASTE Y SATURACIÓN (MODO OSCURO)
                ========================================= */
-            
+
             /* 1. Forzar texto blanco en TODAS las tablas de modo oscuro */
-            body.theme-dark-purple table, body.theme-dark-gray table,
-            body.theme-dark-purple table td, body.theme-dark-gray table td,
-            body.theme-dark-purple table th, body.theme-dark-gray table th {
+            body.theme-dark-purple table,
+            body.theme-dark-gray table,
+            body.theme-dark-purple table td,
+            body.theme-dark-gray table td,
+            body.theme-dark-purple table th,
+            body.theme-dark-gray table th {
                 color: #f8fafc !important;
             }
-            
+
             /* 2. Ajustar el fondo de las filas de la tabla para que no sea blanco puro */
-            body.theme-dark-purple table td, body.theme-dark-gray table td {
+            body.theme-dark-purple table td,
+            body.theme-dark-gray table td {
                 background-color: var(--panel-bg) !important;
                 border-bottom-color: var(--border-soft) !important;
             }
 
             /* 3. Corregir el fondo y texto de los inputs/selects en TODO el sistema */
-            body.theme-dark-purple input, body.theme-dark-gray input,
-            body.theme-dark-purple select, body.theme-dark-gray select,
-            body.theme-dark-purple textarea, body.theme-dark-gray textarea {
+            body.theme-dark-purple input,
+            body.theme-dark-gray input,
+            body.theme-dark-purple select,
+            body.theme-dark-gray select,
+            body.theme-dark-purple textarea,
+            body.theme-dark-gray textarea {
                 background-color: var(--panel-alt) !important;
                 color: #f8fafc !important;
                 border-color: var(--border-strong) !important;
             }
 
             /* 4. Corregir las opciones de los selectores (que a veces se ven blancas) */
-            body.theme-dark-purple option, body.theme-dark-gray option {
+            body.theme-dark-purple option,
+            body.theme-dark-gray option {
                 background-color: var(--panel-bg) !important;
                 color: #f8fafc !important;
             }
 
-            /* 5. Corregir los fondos blancos hardcodeados en el feedback del alumno (dentro del modal) */
-            body.theme-dark-purple #modal-student-body div[style*="background: #f8fafc"],
-            body.theme-dark-gray #modal-student-body div[style*="background: #f8fafc"],
-            body.theme-dark-purple #modal-student-body div[style*="background:#fff"],
-            body.theme-dark-gray #modal-student-body div[style*="background:#fff"] {
-                background-color: var(--panel-alt) !important;
-                color: #f8fafc !important;
-            }
-
-            /* 6. Corregir los textos de las preguntas y justificaciones en el modal */
-            body.theme-dark-purple #modal-student-body p,
-            body.theme-dark-purple #modal-student-body span,
-            body.theme-dark-purple #modal-student-body strong,
-            body.theme-dark-purple #modal-student-body div,
-            body.theme-dark-gray #modal-student-body p,
-            body.theme-dark-gray #modal-student-body span,
-            body.theme-dark-gray #modal-student-body strong,
-            body.theme-dark-gray #modal-student-body div {
-                color: #f8fafc !important;
-            }
+            
 
             /* 7. Mantener los colores de las opciones correctas/incorrectas (verde/rojo) con buen contraste */
-            body.theme-dark-purple #modal-student-body div[style*="background:#dcfce7"],
-            body.theme-dark-gray #modal-student-body div[style*="background:#dcfce7"] {
+            body.theme-dark-purple
+                #modal-student-body
+                div[style*="background:#dcfce7"],
+            body.theme-dark-gray
+                #modal-student-body
+                div[style*="background:#dcfce7"] {
                 color: #166534 !important;
             }
-            body.theme-dark-purple #modal-student-body div[style*="background:#fee2e2"],
-            body.theme-dark-gray #modal-student-body div[style*="background:#fee2e2"] {
+            body.theme-dark-purple
+                #modal-student-body
+                div[style*="background:#fee2e2"],
+            body.theme-dark-gray
+                #modal-student-body
+                div[style*="background:#fee2e2"] {
                 color: #991b1b !important;
             }
 
@@ -911,19 +934,84 @@
             }
 
             /* Corregir contraste de la justificación en modo oscuro */
-            body.theme-dark-purple #modal-student-body div[style*="background: #eff6ff"],
-            body.theme-dark-gray #modal-student-body div[style*="background: #eff6ff"] {
+            body.theme-dark-purple
+                #modal-student-body
+                div[style*="background: #eff6ff"],
+            body.theme-dark-gray
+                #modal-student-body
+                div[style*="background: #eff6ff"] {
+                background-color: #1e3a8a !important; /* Fondo azul oscuro */
+                color: #bfdbfe !important; /* Texto azul muy claro */
+                border-left-color: #3b82f6 !important;
+            }
+
+            /* Asegurar que el texto en negrita dentro de la justificación también sea legible */
+            body.theme-dark-purple
+                #modal-student-body
+                div[style*="background: #eff6ff"]
+                strong,
+            body.theme-dark-gray
+                #modal-student-body
+                div[style*="background: #eff6ff"]
+                strong {
+                color: #ffffff !important;
+            }
+
+            /* =========================================
+               FIX DEFINITIVO DE CONTRASTE PARA MODALES Y TABLAS EN MODO OSCURO
+               ========================================= */
+            
+            /* 1. Corregir los recuadros de "Sustentación" / "Justificación" con fondo azul claro */
+            body.theme-dark-purple div[style*="background: #eff6ff"],
+            body.theme-dark-gray div[style*="background: #eff6ff"],
+            body.theme-dark-purple div[style*="background:#eff6ff"],
+            body.theme-dark-gray div[style*="background:#eff6ff"] {
                 background-color: #1e3a8a !important; /* Fondo azul oscuro */
                 color: #bfdbfe !important;            /* Texto azul muy claro */
                 border-left-color: #3b82f6 !important;
             }
 
-            /* Asegurar que el texto en negrita dentro de la justificación también sea legible */
-            body.theme-dark-purple #modal-student-body div[style*="background: #eff6ff"] strong,
-            body.theme-dark-gray #modal-student-body div[style*="background: #eff6ff"] strong {
-                color: #ffffff !important;
+            /* 2. Corregir los recuadros con fondo gris muy claro (#f8fafc) */
+            body.theme-dark-purple div[style*="background: #f8fafc"],
+            body.theme-dark-gray div[style*="background: #f8fafc"],
+            body.theme-dark-purple div[style*="background:#f8fafc"],
+            body.theme-dark-gray div[style*="background:#f8fafc"] {
+                background-color: var(--panel-alt) !important;
+                color: var(--text-main) !important;
+                border-color: var(--border-soft) !important;
             }
-            
+
+            /* 3. Corregir los recuadros con fondo blanco puro (#fff o #ffffff) */
+            body.theme-dark-purple div[style*="background: #fff"],
+            body.theme-dark-gray div[style*="background: #fff"],
+            body.theme-dark-purple div[style*="background: #ffffff"],
+            body.theme-dark-gray div[style*="background: #ffffff"] {
+                background-color: var(--panel-alt) !important;
+                color: var(--text-main) !important;
+                border-color: var(--border-soft) !important;
+            }
+
+            /* 4. Asegurar que cualquier texto dentro de esos bloques sea legible */
+            body.theme-dark-purple div[style*="background: #eff6ff"] *,
+            body.theme-dark-gray div[style*="background: #eff6ff"] *,
+            body.theme-dark-purple div[style*="background: #f8fafc"] *,
+            body.theme-dark-gray div[style*="background: #f8fafc"] * {
+                color: inherit !important;
+            }
+
+            /* 5. Corregir los cuadros de opciones correctas (verde) e incorrectas (rojo) */
+            /* Aseguramos que si el fondo es claro, el texto sea oscuro para que se lea */
+            body.theme-dark-purple div[style*="background:#dcfce7"],
+            body.theme-dark-gray div[style*="background:#dcfce7"] {
+                color: #166534 !important;
+                border-color: #86efac !important;
+            }
+            body.theme-dark-purple div[style*="background:#fee2e2"],
+            body.theme-dark-gray div[style*="background:#fee2e2"] {
+                color: #991b1b !important;
+                border-color: #fca5a5 !important;
+            }
+
             /* =========================================
            ESTILOS EXCLUSIVOS PARA IMPRESIÓN (PDF)
            ========================================= */
@@ -1006,6 +1094,189 @@
                     color: #fff;
                     border-color: var(--accent-teacher);
                 }
+                /* ESTILOS PARA EL CONSTRUCTOR DE PREGUNTAS */
+                .q-builder-card {
+                    background: var(--panel-bg);
+                    border: 1px solid var(--border-strong);
+                    border-radius: 8px;
+                    padding: 1rem;
+                    margin-bottom: 1rem;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 0.8rem;
+                }
+                .q-builder-header {
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: flex-start;
+                    gap: 1rem;
+                }
+                .q-builder-text {
+                    flex: 1;
+                    font-weight: 600;
+                    font-size: 0.95rem;
+                }
+                .q-builder-controls {
+                    display: flex;
+                    gap: 0.5rem;
+                }
+                .q-builder-controls button {
+                    background: var(--panel-alt);
+                    border: 1px solid var(--border-strong);
+                    border-radius: 4px;
+                    cursor: pointer;
+                    padding: 0.2rem 0.5rem;
+                    color: var(--text-main);
+                    transition: all 0.2s;
+                }
+                .q-builder-controls button:hover {
+                    background: var(--border-soft);
+                }
+                .q-builder-controls .btn-del {
+                    color: #ef4444;
+                    border-color: #ef4444;
+                }
+                .q-builder-controls .btn-del:hover {
+                    background: #fee2e2;
+                }
+
+                .q-builder-options {
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    gap: 0.5rem;
+                    font-size: 0.85rem;
+                }
+                .q-builder-option {
+                    padding: 0.4rem;
+                    border-radius: 4px;
+                    border: 1px solid var(--border-soft);
+                }
+                .q-builder-option.correct {
+                    background: #dcfce7;
+                    color: #166534;
+                    border-color: #86efac;
+                    font-weight: bold;
+                }
+                body.theme-dark-purple .q-builder-option.correct,
+                body.theme-dark-gray .q-builder-option.correct {
+                    background: #064e3b;
+                    color: #a7f3d0;
+                    border-color: #059669;
+                }
+
+                .q-builder-form {
+                    background: var(--panel-alt);
+                    padding: 1rem;
+                    border-radius: 8px;
+                    border: 1px dashed var(--border-strong);
+                    margin-top: 1rem;
+                }
+
+                /* =========================================
+                   ESTILOS MODERNOS PARA EL EDITOR DE PREGUNTAS
+                   ========================================= */
+                .q-list-container {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 1rem;
+                    margin-bottom: 1.5rem;
+                }
+
+                .q-item {
+                    background: var(--panel-bg);
+                    border: 1px solid var(--border-soft);
+                    border-radius: 12px;
+                    padding: 1.2rem;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: flex-start;
+                    gap: 1rem;
+                    transition: all 0.2s;
+                    box-shadow: var(--shadow-sm);
+                }
+
+                .q-item:hover {
+                    border-color: var(--accent-student);
+                    box-shadow: var(--shadow-md);
+                }
+
+                .q-item-content {
+                    flex: 1;
+                }
+
+                .q-item-title {
+                    font-weight: 700;
+                    font-size: 1rem;
+                    color: var(--text-main);
+                    margin-bottom: 0.5rem;
+                }
+
+                .q-item-options {
+                    display: flex;
+                    flex-wrap: wrap;
+                    gap: 0.5rem;
+                    margin-top: 0.5rem;
+                }
+
+                .q-option-badge {
+                    font-size: 0.8rem;
+                    padding: 0.3rem 0.6rem;
+                    border-radius: 6px;
+                    background: var(--panel-alt);
+                    color: var(--text-muted);
+                    border: 1px solid var(--border-soft);
+                }
+
+                .q-option-badge.correct {
+                    background: #dcfce7;
+                    color: #166534;
+                    border-color: #86efac;
+                    font-weight: bold;
+                }
+
+                body.theme-dark-purple .q-option-badge.correct,
+                body.theme-dark-gray .q-option-badge.correct {
+                    background: #064e3b;
+                    color: #a7f3d0;
+                    border-color: #059669;
+                }
+
+                .q-item-actions {
+                    display: flex;
+                    gap: 0.5rem;
+                    flex-shrink: 0;
+                }
+
+                .q-btn-icon {
+                    background: var(--panel-alt);
+                    border: 1px solid var(--border-strong);
+                    border-radius: 8px;
+                    width: 36px;
+                    height: 36px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    cursor: pointer;
+                    font-size: 1.1rem;
+                    color: var(--text-main);
+                    transition: all 0.2s;
+                }
+
+                .q-btn-icon:hover {
+                    background: var(--border-soft);
+                    transform: scale(1.05);
+                }
+
+                .q-btn-icon.danger {
+                    color: #ef4444;
+                    border-color: #fca5a5;
+                }
+
+                .q-btn-icon.danger:hover {
+                    background: #fee2e2;
+                }
+
+                /* El modal reutiliza tus estilos de .modal-overlay y .modal-content */
             }
         </style>
 
@@ -1372,19 +1643,36 @@
             <div id="view-teacher-register" class="view">
                 <div class="form-card">
                     <!-- Contenedor flex para alinear ambos botones -->
-                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
-                        <button class="btn-secondary" onclick="switchView('view-role-selection', true)">
+                    <div
+                        style="
+                            display: flex;
+                            justify-content: space-between;
+                            align-items: center;
+                            margin-bottom: 1rem;
+                        "
+                    >
+                        <button
+                            class="btn-secondary"
+                            onclick="switchView('view-role-selection', true)"
+                        >
                             ← Volver
                         </button>
-                        <button class="btn-secondary" onclick="logoutTeacher()" style="background: #ef4444; color: #fff; border: none;">
+                        <button
+                            class="btn-secondary"
+                            onclick="logoutTeacher()"
+                            style="
+                                background: #ef4444;
+                                color: #fff;
+                                border: none;
+                            "
+                        >
                             Cerrar Sesión
                         </button>
                     </div>
-                    
+
                     <h3>Configurar Nueva Sala de Examen</h3>
-            
+
                     <div class="form-grid">
-                        
                         <div class="form-field">
                             <label>Nombre de la Sala (Clave)</label
                             ><input
@@ -1410,7 +1698,7 @@
                                 min="1"
                             />
                         </div>
-            
+
                         <div class="form-field full">
                             <label style="margin-bottom: 0.5rem"
                                 >1. Seleccione los Capítulos a Evaluar</label
@@ -1421,7 +1709,7 @@
                             ></div>
                         </div>
                     </div>
-            
+
                     <!-- BOTONES DE ACCIÓN (MODIFICADO) -->
                     <div
                         style="
@@ -2842,8 +3130,12 @@
             // ================= REGISTRO DOCENTE CON APROBACIÓN =================
             // ================= REGISTRO DOCENTE CON APROBACIÓN =================
             function registerTeacherAccount() {
-                const name = document.getElementById("signup-name").value.trim();
-                const email = document.getElementById("signup-email").value.trim();
+                const name = document
+                    .getElementById("signup-name")
+                    .value.trim();
+                const email = document
+                    .getElementById("signup-email")
+                    .value.trim();
                 const pass = document.getElementById("signup-pass").value;
                 const pass2 = document.getElementById("signup-pass2").value;
                 const msg = document.getElementById("signup-msg");
@@ -2869,16 +3161,21 @@
                 auth.createUserWithEmailAndPassword(email, pass)
                     .then((cred) => {
                         // 🔑 Guardamos el nombre en el perfil de Firebase Auth
-                        return cred.user.updateProfile({ displayName: name })
+                        return cred.user
+                            .updateProfile({ displayName: name })
                             .then(() => {
                                 // Guardar solicitud en la BD (pendiente de aprobación)
-                                return db.ref("solicitudes_docentes/" + cred.user.uid).set({
-                                    nombre: name,
-                                    email: email,
-                                    uid: cred.user.uid,
-                                    fecha: Date.now(),
-                                    estado: "pendiente",
-                                });
+                                return db
+                                    .ref(
+                                        "solicitudes_docentes/" + cred.user.uid,
+                                    )
+                                    .set({
+                                        nombre: name,
+                                        email: email,
+                                        uid: cred.user.uid,
+                                        fecha: Date.now(),
+                                        estado: "pendiente",
+                                    });
                             })
                             .then(() => cred.user.sendEmailVerification());
                     })
@@ -2905,7 +3202,9 @@
 
             // ================= AUTENTICACIÓN DOCENTE =================
             function loginTeacher() {
-                const email = document.getElementById("t-login-email").value.trim();
+                const email = document
+                    .getElementById("t-login-email")
+                    .value.trim();
                 const pass = document.getElementById("t-login-pass").value;
                 const msg = document.getElementById("t-login-msg");
                 msg.textContent = "";
@@ -2913,46 +3212,77 @@
                     msg.textContent = "Complete correo y contraseña.";
                     return;
                 }
-            
+
                 const emailKey = email.replace(/\./g, "_");
-            
+
                 auth.signInWithEmailAndPassword(email, pass)
                     .then((cred) => {
                         if (!cred.user.emailVerified) {
                             auth.signOut();
-                            throw new Error("Debe verificar su correo electrónico. Revise su bandeja de entrada.");
+                            throw new Error(
+                                "Debe verificar su correo electrónico. Revise su bandeja de entrada.",
+                            );
                         }
-            
+
                         // 1. Verificamos si está en docentes_autorizados
-                        return db.ref("docentes_autorizados/" + emailKey).once("value")
+                        return db
+                            .ref("docentes_autorizados/" + emailKey)
+                            .once("value")
                             .then((snap) => {
                                 if (snap.exists()) {
                                     const data = snap.val();
                                     if (data.activo === false) {
                                         auth.signOut();
-                                        throw new Error("Su cuenta ha sido desactivada. Contacte al administrador.");
+                                        throw new Error(
+                                            "Su cuenta ha sido desactivada. Contacte al administrador.",
+                                        );
                                     }
                                     // Vincular UID automáticamente si no lo tiene
                                     if (!data.uid || data.uid === "") {
-                                        db.ref("docentes_autorizados/" + emailKey).update({
-                                            uid: auth.currentUser.uid,
-                                        }).catch((err) => console.warn("No se pudo vincular UID:", err.message));
+                                        db.ref(
+                                            "docentes_autorizados/" + emailKey,
+                                        )
+                                            .update({
+                                                uid: auth.currentUser.uid,
+                                            })
+                                            .catch((err) =>
+                                                console.warn(
+                                                    "No se pudo vincular UID:",
+                                                    err.message,
+                                                ),
+                                            );
                                     }
-                                    document.getElementById("teacher-email-badge").textContent = "👤 " + (data.nombre || email);
-                                    return switchView("view-teacher-register", true);
+                                    document.getElementById(
+                                        "teacher-email-badge",
+                                    ).textContent =
+                                        "👤 " + (data.nombre || email);
+                                    return switchView(
+                                        "view-teacher-register",
+                                        true,
+                                    );
                                 }
-            
+
                                 // 2. Si NO está en docentes_autorizados, verificamos si es ADMIN
-                                return db.ref("admins/" + auth.currentUser.uid).once("value")
+                                return db
+                                    .ref("admins/" + auth.currentUser.uid)
+                                    .once("value")
                                     .then((adminSnap) => {
                                         if (adminSnap.exists()) {
                                             // Es admin, le damos pase directo como docente
-                                            document.getElementById("teacher-email-badge").textContent = "👤 Admin: " + email;
-                                            switchView("view-teacher-register", true);
+                                            document.getElementById(
+                                                "teacher-email-badge",
+                                            ).textContent =
+                                                "👤 Admin: " + email;
+                                            switchView(
+                                                "view-teacher-register",
+                                                true,
+                                            );
                                         } else {
                                             // No es docente ni admin
                                             auth.signOut();
-                                            throw new Error("Su cuenta aún no ha sido aprobada por el administrador. Contacte al coordinador.");
+                                            throw new Error(
+                                                "Su cuenta aún no ha sido aprobada por el administrador. Contacte al coordinador.",
+                                            );
                                         }
                                     });
                             });
@@ -3274,7 +3604,6 @@
 
             // Paso 1: Abrir la vista y pintar los formularios
             function goToTeacherConfig() {
-               
                 const cName = document
                     .getElementById("t-classname")
                     .value.trim();
@@ -3282,19 +3611,10 @@
 
                 if (!cName || !pass) {
                     return alert(
-                        "Por favor, complete el Nombre del Docente, Nombre de la Sala y Contraseña antes de configurar preguntas.",
+                        "Por favor, complete el Nombre de la Sala y Contraseña antes de configurar preguntas.",
                     );
                 }
 
-                // Limpiamos las preguntas que hubiera de una sesión anterior
-                teacherCustomQuestions = {};
-
-                const container = document.getElementById(
-                    "teacher-config-videos-container",
-                );
-                container.innerHTML = "";
-
-                // Obtenemos los capítulos seleccionados de las tarjetas
                 const selectedCards = document.querySelectorAll(
                     ".chapter-select-card.selected",
                 );
@@ -3313,7 +3633,27 @@
                     );
                 }
 
-                // Recorremos los capítulos y videos para pintar los formularios
+                // 🔑 Inicializar el estado global con las preguntas de fábrica si no existen
+                if (!window.preguntasEnEdicion) {
+                    window.preguntasEnEdicion = {};
+                    selectedChaps.forEach((capId) => {
+                        const dataCap = bancoPreguntas[capId];
+                        if (!dataCap) return;
+                        dataCap.videos.forEach((vid) => {
+                            // Clonamos profundamente para no afectar el original
+                            window.preguntasEnEdicion[vid.id] = JSON.parse(
+                                JSON.stringify(vid.preguntas),
+                            );
+                        });
+                    });
+                }
+
+                const container = document.getElementById(
+                    "teacher-config-videos-container",
+                );
+                container.innerHTML = "";
+
+                // Pintar la interfaz por cada video
                 selectedChaps.forEach((capId) => {
                     const dataCap = bancoPreguntas[capId];
                     if (!dataCap) return;
@@ -3321,39 +3661,302 @@
                     dataCap.videos.forEach((vid) => {
                         let vidBox = document.createElement("div");
                         vidBox.style.cssText =
-                            "background: var(--panel-alt); border: 1px solid var(--border-soft); border-radius: 8px; padding: 1rem; margin-bottom: 1rem;";
+                            "background: var(--panel-alt); border: 1px solid var(--border-soft); border-radius: 12px; padding: 1.5rem; margin-bottom: 1.5rem;";
 
                         vidBox.innerHTML = `
-                            <h4 style="margin: 0 0 1rem 0; font-size: 1rem; color: var(--accent-teacher);">Video: ${vid.titulo} (Cap. ${capId})</h4>
-                            <div style="background: var(--panel-bg); padding: 1rem; border-radius: 6px; border: 1px solid var(--border-strong);">
-                                <h5 style="margin: 0 0 0.5rem 0; font-size: 0.9rem;">➕ Proponer Nueva Pregunta</h5>
-                                <div class="form-field" style="margin-bottom: 0.5rem;">
-                                    <input type="text" id="cq-text-${vid.id}" placeholder="Enunciado de la pregunta" style="width: 100%; padding: 0.5rem;">
-                                </div>
-                                <div class="form-grid" style="gap: 0.5rem; margin-bottom: 0.5rem;">
-                                    <input type="text" id="cq-a-${vid.id}" placeholder="Opción A" style="padding: 0.5rem;">
-                                    <input type="text" id="cq-b-${vid.id}" placeholder="Opción B" style="padding: 0.5rem;">
-                                    <input type="text" id="cq-c-${vid.id}" placeholder="Opción C" style="padding: 0.5rem;">
-                                    <input type="text" id="cq-d-${vid.id}" placeholder="Opción D" style="padding: 0.5rem;">
-                                </div>
-                                <div class="form-grid" style="gap: 0.5rem;">
-                                    <select id="cq-correct-${vid.id}" style="padding: 0.5rem;">
-                                        <option value="0">Correcta: Opción A</option>
-                                        <option value="1">Correcta: Opción B</option>
-                                        <option value="2">Correcta: Opción C</option>
-                                        <option value="3">Correcta: Opción D</option>
-                                    </select>
-                                    <input type="text" id="cq-just-${vid.id}" placeholder="Explicación / Justificación" style="padding: 0.5rem;">
-                                </div>
-                                <button type="button" class="btn-secondary" onclick="addCustomQuestion('${vid.id}')" style="margin-top: 0.5rem; font-size: 0.8rem;">+ Agregar</button>
-                                <div id="cq-msg-${vid.id}" style="font-size: 0.8rem; color: #059669; margin-top: 0.5rem; font-weight: bold;"></div>
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                                <h4 style="margin: 0; font-size: 1.1rem; color: var(--accent-teacher);">🎬 ${vid.titulo} (Cap. ${capId})</h4>
+                                <button class="btn-secondary" onclick="resetPreguntasVideo('${vid.id}', ${capId})" style="font-size: 0.8rem; background: #ef4444; color: white; border: none;">🔄 Restaurar a Fábrica</button>
                             </div>
+                            <div id="lista-preguntas-${vid.id}" class="q-list-container"></div>
+                            <button class="btn btn-secondary" onclick="openQuestionModal('${vid.id}', null)" style="width: 100%; border-style: dashed; justify-content: center; margin-top: 1rem;">➕ Añadir Nueva Pregunta</button>
                         `;
                         container.appendChild(vidBox);
+
+                        // Renderizar la lista de preguntas
+                        renderListaPreguntas(vid.id);
                     });
                 });
 
                 switchView("view-teacher-config");
+            }
+
+            // ========================================================
+            // LÓGICA DEL MODAL (Crear/Editar Preguntas)
+            // ========================================================
+            let currentEditingVidId = null;
+            let currentEditingIndex = null;
+
+            function openQuestionModal(vidId, index) {
+                currentEditingVidId = vidId;
+                currentEditingIndex = index;
+
+                const modal = document.getElementById("question-editor-modal");
+                const title = document.getElementById("q-modal-title");
+
+                // Limpiar campos
+                document.getElementById("q-modal-text").value = "";
+                document.getElementById("q-modal-a").value = "";
+                document.getElementById("q-modal-b").value = "";
+                document.getElementById("q-modal-c").value = "";
+                document.getElementById("q-modal-d").value = "";
+                document.getElementById("q-modal-correct").value = "0";
+                document.getElementById("q-modal-just").value = "";
+
+                if (index !== null) {
+                    // Modo Edición
+                    title.innerText = "Editar Pregunta";
+                    const q = window.preguntasEnEdicion[vidId][index];
+                    document.getElementById("q-modal-text").value = q.pregunta;
+                    document.getElementById("q-modal-a").value = q.opciones[0];
+                    document.getElementById("q-modal-b").value = q.opciones[1];
+                    document.getElementById("q-modal-c").value = q.opciones[2];
+                    document.getElementById("q-modal-d").value = q.opciones[3];
+                    document.getElementById("q-modal-correct").value =
+                        q.correcta;
+                    document.getElementById("q-modal-just").value =
+                        q.justificacion || "";
+                } else {
+                    // Modo Creación
+                    title.innerText = "Nueva Pregunta";
+                }
+
+                modal.style.display = "flex";
+            }
+
+            function saveQuestionFromModal() {
+                const text = document
+                    .getElementById("q-modal-text")
+                    .value.trim();
+                const a = document.getElementById("q-modal-a").value.trim();
+                const b = document.getElementById("q-modal-b").value.trim();
+                const c = document.getElementById("q-modal-c").value.trim();
+                const d = document.getElementById("q-modal-d").value.trim();
+                const correct = parseInt(
+                    document.getElementById("q-modal-correct").value,
+                );
+                const just = document
+                    .getElementById("q-modal-just")
+                    .value.trim();
+
+                if (!text || !a || !b || !c || !d || !just) {
+                    return alert("Por favor, complete todos los campos.");
+                }
+
+                const nuevaPregunta = {
+                    pregunta: text,
+                    opciones: [a, b, c, d],
+                    correcta: correct,
+                    justificacion: just,
+                };
+
+                if (currentEditingIndex !== null) {
+                    // Reemplazar
+                    window.preguntasEnEdicion[currentEditingVidId][
+                        currentEditingIndex
+                    ] = nuevaPregunta;
+                } else {
+                    // Agregar
+                    window.preguntasEnEdicion[currentEditingVidId].push(
+                        nuevaPregunta,
+                    );
+                }
+
+                document.getElementById("question-editor-modal").style.display =
+                    "none";
+                renderListaPreguntas(currentEditingVidId);
+            }
+
+            // Función para pintar las preguntas en la lista
+            function renderListaPreguntas(vidId) {
+                const container = document.getElementById(
+                    `lista-preguntas-${vidId}`,
+                );
+                if (!container) return;
+
+                container.innerHTML = "";
+                const preguntas = window.preguntasEnEdicion[vidId] || [];
+
+                if (preguntas.length === 0) {
+                    container.innerHTML = `<p style="text-align: center; color: var(--text-muted); font-style: italic;">No hay preguntas en este video. Añade una nueva.</p>`;
+                    return;
+                }
+
+                preguntas.forEach((q, index) => {
+                    let opsHtml = "";
+                    q.opciones.forEach((op, i) => {
+                        const isCorrect = i === q.correcta;
+                        opsHtml += `<span class="q-option-badge ${isCorrect ? "correct" : ""}">${String.fromCharCode(65 + i)}) ${op}</span>`;
+                    });
+
+                    container.innerHTML += `
+                        <div class="q-item">
+                            <div class="q-item-content">
+                                <div class="q-item-title">P${index + 1}: ${q.pregunta}</div>
+                                <div class="q-item-options">${opsHtml}</div>
+                            </div>
+                            <div class="q-item-actions">
+                                <button class="q-btn-icon" onclick="openQuestionModal('${vidId}', ${index})" title="Editar">✏️</button>
+                                <button class="q-btn-icon danger" onclick="deleteQuestionFromList('${vidId}', ${index})" title="Eliminar">🗑️</button>
+                            </div>
+                        </div>
+                    `;
+                });
+            }
+
+            // Eliminar pregunta
+            function deleteQuestionFromList(vidId, index) {
+                if (!confirm("¿Seguro que deseas eliminar esta pregunta?"))
+                    return;
+                window.preguntasEnEdicion[vidId].splice(index, 1);
+                renderListaPreguntas(vidId);
+            }
+
+            // Restaurar a fábrica por video (o capítulo)
+            function resetPreguntasVideo(vidId, capId) {
+                if (
+                    !confirm(
+                        "¿Restaurar las preguntas originales de este video? Se perderán tus cambios.",
+                    )
+                )
+                    return;
+                const dataCap = bancoPreguntas[capId];
+                const vidOriginal = dataCap.videos.find((v) => v.id === vidId);
+                if (vidOriginal) {
+                    window.preguntasEnEdicion[vidId] = JSON.parse(
+                        JSON.stringify(vidOriginal.preguntas),
+                    );
+                    renderListaPreguntas(vidId);
+                }
+            }
+
+            // Función auxiliar para pintar las preguntas en el constructor
+            function renderPreguntasBuilder(vidId) {
+                const container = document.getElementById(
+                    `lista-preguntas-${vidId}`,
+                );
+                if (!container) return;
+
+                container.innerHTML = "";
+                const preguntas = window._preguntasConfig[vidId] || [];
+
+                preguntas.forEach((q, index) => {
+                    let opsHtml = "";
+                    q.opciones.forEach((op, i) => {
+                        const isCorrect = i === q.correcta;
+                        opsHtml += `<div class="q-builder-option ${isCorrect ? "correct" : ""}">${String.fromCharCode(65 + i)}) ${op}</div>`;
+                    });
+
+                    container.innerHTML += `
+                        <div class="q-builder-card">
+                            <div class="q-builder-header">
+                                <div class="q-builder-text">P${index + 1}: ${q.pregunta}</div>
+                                <div class="q-builder-controls">
+                                    <button title="Eliminar" class="btn-del" onclick="eliminarPreguntaBuilder('${vidId}', ${index})">🗑️</button>
+                                </div>
+                            </div>
+                            <div class="q-builder-options">
+                                ${opsHtml}
+                            </div>
+                            ${q.justificacion ? `<div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.5rem;"><b>Sustentación:</b> ${q.justificacion}</div>` : ""}
+                        </div>
+                    `;
+                });
+
+                // Actualizar el selector de reemplazo
+                const replaceSelect = document.getElementById(
+                    `replace-index-${vidId}`,
+                );
+                if (replaceSelect) {
+                    replaceSelect.innerHTML = preguntas
+                        .map(
+                            (q, i) =>
+                                `<option value="${i}">Pregunta ${i + 1}: ${q.pregunta.substring(0, 30)}...</option>`,
+                        )
+                        .join("");
+                }
+            }
+
+            // Función para eliminar una pregunta
+            function eliminarPreguntaBuilder(vidId, index) {
+                if (
+                    !confirm(
+                        "¿Seguro que deseas eliminar esta pregunta del examen?",
+                    )
+                )
+                    return;
+                window._preguntasConfig[vidId].splice(index, 1);
+                renderPreguntasBuilder(vidId);
+            }
+
+            // Función que procesa el formulario (Agregar o Reemplazar)
+            function procesarPreguntaBuilder(vidId) {
+                const action = document.getElementById(`action-${vidId}`).value;
+                const qText = document
+                    .getElementById(`cq-text-${vidId}`)
+                    .value.trim();
+                const optA = document
+                    .getElementById(`cq-a-${vidId}`)
+                    .value.trim();
+                const optB = document
+                    .getElementById(`cq-b-${vidId}`)
+                    .value.trim();
+                const optC = document
+                    .getElementById(`cq-c-${vidId}`)
+                    .value.trim();
+                const optD = document
+                    .getElementById(`cq-d-${vidId}`)
+                    .value.trim();
+                const correctIdx = parseInt(
+                    document.getElementById(`cq-correct-${vidId}`).value,
+                );
+                const just = document
+                    .getElementById(`cq-just-${vidId}`)
+                    .value.trim();
+
+                if (!qText || !optA || !optB || !optC || !optD || !just) {
+                    return alert(
+                        "Por favor, complete todos los campos de la pregunta.",
+                    );
+                }
+
+                const nuevaPregunta = {
+                    pregunta: qText,
+                    opciones: [optA, optB, optC, optD],
+                    correcta: correctIdx,
+                    justificacion: just,
+                    es_nueva: true,
+                };
+
+                if (action === "add") {
+                    // Agregar al final
+                    window._preguntasConfig[vidId].push(nuevaPregunta);
+                    document.getElementById(`cq-msg-${vidId}`).textContent =
+                        "✔ Pregunta agregada al final.";
+                } else {
+                    // Reemplazar
+                    const replaceIndex = parseInt(
+                        document.getElementById(`replace-index-${vidId}`).value,
+                    );
+                    nuevaPregunta.id_original =
+                        window._preguntasConfig[vidId][
+                            replaceIndex
+                        ].id_original;
+                    window._preguntasConfig[vidId][replaceIndex] =
+                        nuevaPregunta;
+                    document.getElementById(`cq-msg-${vidId}`).textContent =
+                        "✔ Pregunta reemplazada.";
+                }
+
+                // Limpiar form
+                document.getElementById(`cq-text-${vidId}`).value = "";
+                document.getElementById(`cq-a-${vidId}`).value = "";
+                document.getElementById(`cq-b-${vidId}`).value = "";
+                document.getElementById(`cq-c-${vidId}`).value = "";
+                document.getElementById(`cq-d-${vidId}`).value = "";
+                document.getElementById(`cq-just-${vidId}`).value = "";
+
+                renderPreguntasBuilder(vidId);
             }
 
             // Paso 2: Agregar una pregunta a la memoria temporal
@@ -3420,57 +4023,86 @@
                     alert("Debe iniciar sesión como docente.");
                     return switchView("view-teacher-login", true);
                 }
-            
-                // 🔑 Ya NO leemos t-teachername
-                const cName = document.getElementById("t-classname").value.trim();
+
+                const cName = document
+                    .getElementById("t-classname")
+                    .value.trim();
                 const pass = document.getElementById("t-pass").value.trim();
                 const time = parseInt(document.getElementById("t-time").value);
-            
-                const selectedCards = document.querySelectorAll(".chapter-select-card.selected");
+
+                const selectedCards = document.querySelectorAll(
+                    ".chapter-select-card.selected",
+                );
                 const selectedChaps = Array.from(selectedCards).map((card) => {
-                    const titleText = card.querySelector(".chapter-card-title").innerText;
-                    return parseInt(titleText.replace("Capítulo ", "").split(":")[0]);
+                    const titleText = card.querySelector(
+                        ".chapter-card-title",
+                    ).innerText;
+                    return parseInt(
+                        titleText.replace("Capítulo ", "").split(":")[0],
+                    );
                 });
-            
+
                 if (!cName || !pass || selectedChaps.length === 0) {
-                    return alert("Complete todos los campos y seleccione al menos un capítulo.");
+                    return alert(
+                        "Complete todos los campos y seleccione al menos un capítulo.",
+                    );
                 }
-            
+
                 const classKey = cName.toLowerCase();
-            
-                db.ref("clases/" + classKey).once("value").then((snap) => {
-                    if (snap.exists()) {
-                        const currentOwner = snap.val().ownerUid;
-                        if (currentOwner && currentOwner !== auth.currentUser.uid) {
-                            return alert("❌ Ya existe una sala con ese nombre creada por otro docente. Elija otro nombre.");
+
+                db.ref("clases/" + classKey)
+                    .once("value")
+                    .then((snap) => {
+                        if (snap.exists()) {
+                            const currentOwner = snap.val().ownerUid;
+                            if (
+                                currentOwner &&
+                                currentOwner !== auth.currentUser.uid
+                            ) {
+                                return alert(
+                                    "❌ Ya existe una sala con ese nombre creada por otro docente. Elija otro nombre.",
+                                );
+                            }
+                            if (
+                                !confirm(
+                                    "⚠️ ADVERTENCIA:\n\nYa existe una sala con el nombre '" +
+                                        cName +
+                                        "'.\nSi continúas, se borrarán TODOS los datos.\n\n¿Deseas sobrescribirla?",
+                                )
+                            )
+                                return;
                         }
-                        if (!confirm("⚠️ ADVERTENCIA:\n\nYa existe una sala con el nombre '" + cName + "'.\nSi continúas, se borrarán TODOS los datos.\n\n¿Deseas sobrescribirla?")) return;
-                    }
-            
-                    // 🔑 Obtenemos el nombre automáticamente
-                    const email = auth.currentUser.email;
-                    const teacherName = auth.currentUser.displayName || email.split("@")[0];
-            
-                    const classData = {
-                        teacherName: teacherName, // 🔑 Nombre automático
-                        className: cName,
-                        pass,
-                        timeLimit: time,
-                        chapters: selectedChaps,
-                        status: "waiting",
-                        startTime: 0,
-                        customQuestions: teacherCustomQuestions,
-                        ownerUid: auth.currentUser.uid,
-                        ownerEmail: auth.currentUser.email,
-                        createdAt: Date.now(),
-                    };
-            
-                    db.ref("clases/" + classKey).set(classData).then(() => {
-                        localStorage.setItem("docenteClase", classKey);
-                        teacherCustomQuestions = {};
-                        enterTeacherDashboard(classKey, classData);
+
+                        const email = auth.currentUser.email;
+                        const teacherName =
+                            auth.currentUser.displayName || email.split("@")[0];
+
+                        // 🔑 GUARDAMOS LAS PREGUNTAS CONFIGURADAS (o null si usó las de fábrica)
+                        const customQuestionsData =
+                            window.preguntasEnEdicion || null;
+
+                        const classData = {
+                            teacherName: teacherName,
+                            className: cName,
+                            pass,
+                            timeLimit: time,
+                            chapters: selectedChaps,
+                            status: "waiting",
+                            startTime: 0,
+                            customQuestions: customQuestionsData, // Aquí se guarda el paquete completo
+                            ownerUid: auth.currentUser.uid,
+                            ownerEmail: auth.currentUser.email,
+                            createdAt: Date.now(),
+                        };
+
+                        db.ref("clases/" + classKey)
+                            .set(classData)
+                            .then(() => {
+                                localStorage.setItem("docenteClase", classKey);
+                                window.preguntasEnEdicion = null; // Limpiar para no mezclar salas
+                                enterTeacherDashboard(classKey, classData);
+                            });
                     });
-                });
             }
 
             function enterTeacherDashboard(classKey, data) {
@@ -3721,25 +4353,24 @@
 
                             dataCap.videos.forEach((vid) => {
                                 html += `
-                                    <div style="margin-bottom: 1.5rem; padding: 1rem; background: var(--panel-alt); border-radius: 8px;">
-                                        <h4 style="margin: 0 0 1rem 0; font-size:1rem; color:var(--accent-teacher);">Video: ${vid.titulo}</h4>
-                                        <div class="video-responsive" style="margin-bottom:1rem;">
-                                            <video controls preload="metadata">
-                                                <source src="videos/${folderName}/${vid.id}.mp4" type="video/mp4">
-                                            </video>
-                                        </div>
-                                `;
+                                <div style="margin-bottom: 1.5rem; padding: 1rem; background: var(--panel-alt); border-radius: 8px;">
+                                    <h4 style="margin: 0 0 1rem 0; font-size:1rem; color:var(--accent-teacher);">Video: ${vid.titulo}</h4>
+                                    <div class="video-responsive" style="margin-bottom:1rem;">
+                                        <video controls preload="metadata">
+                                            <source src="videos/${folderName}/${vid.id}.mp4" type="video/mp4">
+                                        </video>
+                                    </div>
+                            `;
 
-                                // MEZCLA DE PREGUNTAS
-                                let customQs =
+                                // 🔑 MEZCLA: Leer de customQuestions si existe
+                                let videoQuestionsToRender = vid.preguntas;
+                                if (
                                     data.customQuestions &&
                                     data.customQuestions[vid.id]
-                                        ? data.customQuestions[vid.id]
-                                        : [];
-                                let videoQuestionsToRender = [
-                                    ...vid.preguntas,
-                                    ...customQs,
-                                ];
+                                ) {
+                                    videoQuestionsToRender =
+                                        data.customQuestions[vid.id];
+                                }
 
                                 videoQuestionsToRender.forEach((q, qIdx) => {
                                     let ops = "";
@@ -3756,10 +4387,10 @@
                                         : "";
 
                                     html += `<div style="margin-bottom:1rem; padding:1rem; border:1px solid var(--border-soft); border-radius:8px; background:var(--panel-bg);">
-                                                <p style="margin:0 0 0.5rem 0;"><b>P${qIdx + 1}:</b> ${q.pregunta}</p>
-                                                ${ops}
-                                                ${just}
-                                            </div>`;
+                                            <p style="margin:0 0 0.5rem 0;"><b>P${qIdx + 1}:</b> ${q.pregunta}</p>
+                                            ${ops}
+                                            ${just}
+                                        </div>`;
                                 });
                                 html += `</div>`;
                             });
@@ -3776,49 +4407,83 @@
             // ================= IMPRIMIR NOTAS CON FEEDBACK =================
 
             function imprimirNotasDesdeHistorial() {
-                const filtroClase = document.getElementById("historial-filtro-clase").value;
-                if (!filtroClase) return alert("Por favor, seleccione una clase específica en el filtro para imprimir sus notas.");
-            
+                const filtroClase = document.getElementById(
+                    "historial-filtro-clase",
+                ).value;
+                if (!filtroClase)
+                    return alert(
+                        "Por favor, seleccione una clase específica en el filtro para imprimir sus notas.",
+                    );
+
                 // 🔑 Buscamos la clase por su nombre exacto (className) en lugar de adivinar la clave
-                db.ref("clases").once("value").then((snap) => {
-                    let claseEncontrada = null;
-                    snap.forEach((child) => {
-                        const data = child.val();
-                        if (data.className === filtroClase) {
-                            claseEncontrada = { key: child.key, ...data };
+                db.ref("clases")
+                    .once("value")
+                    .then((snap) => {
+                        let claseEncontrada = null;
+                        snap.forEach((child) => {
+                            const data = child.val();
+                            if (data.className === filtroClase) {
+                                claseEncontrada = { key: child.key, ...data };
+                            }
+                        });
+
+                        if (!claseEncontrada) {
+                            return alert(
+                                "No se encontraron datos para la clase seleccionada.",
+                            );
                         }
-                    });
-            
-                    if (!claseEncontrada) {
-                        return alert("No se encontraron datos para la clase seleccionada.");
-                    }
-            
-                    const data = claseEncontrada;
-                    if (!data.estudiantes) return alert("No hay datos de esta clase para imprimir.");
-            
-                    // Limpiar bloque previo
-                    const oldStats = document.getElementById("print-stats-block");
-                    if (oldStats) oldStats.remove();
-                    
-                    document.getElementById("print-date").innerText = new Date().toLocaleString();
-                    const printBody = document.getElementById("print-table-body");
-                    printBody.innerHTML = "";
-                    
-                    document.getElementById("print-class-info").innerText = 
-                        `Sala: ${data.className.toUpperCase()} | Docente: ${data.teacherName} | Fecha: ${new Date().toLocaleString()}`;
-            
-                    const studentsList = Object.values(data.estudiantes).sort((a, b) => (b.score || 0) - (a.score || 0));
-                    
-                    // Estadísticas
-                    let totalAlumnos = studentsList.length;
-                    let alumnosTerminados = studentsList.filter(s => s.finished);
-                    let sumaNotas = 0;
-                    alumnosTerminados.forEach(s => sumaNotas += parseFloat(s.score) || 0);
-                    let promedio = alumnosTerminados.length > 0 ? (sumaNotas / alumnosTerminados.length).toFixed(2) : "0.00";
-                    let mejorNota = alumnosTerminados.length > 0 ? alumnosTerminados[0].score : "0.0";
-                    let peorNota = alumnosTerminados.length > 0 ? alumnosTerminados[alumnosTerminados.length - 1].score : "0.0";
-            
-                    let statsHtml = `
+
+                        const data = claseEncontrada;
+                        if (!data.estudiantes)
+                            return alert(
+                                "No hay datos de esta clase para imprimir.",
+                            );
+
+                        // Limpiar bloque previo
+                        const oldStats =
+                            document.getElementById("print-stats-block");
+                        if (oldStats) oldStats.remove();
+
+                        document.getElementById("print-date").innerText =
+                            new Date().toLocaleString();
+                        const printBody =
+                            document.getElementById("print-table-body");
+                        printBody.innerHTML = "";
+
+                        document.getElementById("print-class-info").innerText =
+                            `Sala: ${data.className.toUpperCase()} | Docente: ${data.teacherName} | Fecha: ${new Date().toLocaleString()}`;
+
+                        const studentsList = Object.values(
+                            data.estudiantes,
+                        ).sort((a, b) => (b.score || 0) - (a.score || 0));
+
+                        // Estadísticas
+                        let totalAlumnos = studentsList.length;
+                        let alumnosTerminados = studentsList.filter(
+                            (s) => s.finished,
+                        );
+                        let sumaNotas = 0;
+                        alumnosTerminados.forEach(
+                            (s) => (sumaNotas += parseFloat(s.score) || 0),
+                        );
+                        let promedio =
+                            alumnosTerminados.length > 0
+                                ? (
+                                      sumaNotas / alumnosTerminados.length
+                                  ).toFixed(2)
+                                : "0.00";
+                        let mejorNota =
+                            alumnosTerminados.length > 0
+                                ? alumnosTerminados[0].score
+                                : "0.0";
+                        let peorNota =
+                            alumnosTerminados.length > 0
+                                ? alumnosTerminados[
+                                      alumnosTerminados.length - 1
+                                  ].score
+                                : "0.0";
+
+                        let statsHtml = `
                         <div id="print-stats-block" style="border: 1px solid #000; padding: 1rem; margin-bottom: 1rem; font-size: 11px;">
                             <h3 style="margin: 0 0 0.5rem 0; font-size: 14px; text-align: center;">Resumen Estadístico del Aula</h3>
                             <p style="margin: 0.2rem 0;"><b>Total de Alumnos Registrados:</b> ${totalAlumnos}</p>
@@ -3827,21 +4492,23 @@
                             <p style="margin: 0.2rem 0;"><b>Nota Más Alta:</b> ${mejorNota} | <b>Nota Más Baja:</b> ${peorNota}</p>
                         </div>
                     `;
-            
-                    let index = 1;
-                    studentsList.forEach(st => {
-                        let nota = st.finished ? st.score : "N/A";
-                        let aciertos = st.finished ? `${st.correctas} / ${st.totalQ}` : "-";
-                        let feedbackText = "-";
-                        if (st.feedback) {
-                            feedbackText = `
+
+                        let index = 1;
+                        studentsList.forEach((st) => {
+                            let nota = st.finished ? st.score : "N/A";
+                            let aciertos = st.finished
+                                ? `${st.correctas} / ${st.totalQ}`
+                                : "-";
+                            let feedbackText = "-";
+                            if (st.feedback) {
+                                feedbackText = `
                                 <b>Estrellas:</b> ${st.feedback.estrellas}/6<br>
                                 <b>Preguntas:</b> ${st.feedback.utilidad}<br>
                                 <b>Interfaz:</b> ${st.feedback.intuitiva}<br>
                                 <b>Sugerencia:</b> ${st.feedback.texto || "Ninguna"}
                             `;
-                        }
-                        printBody.innerHTML += `
+                            }
+                            printBody.innerHTML += `
                             <tr>
                                 <td>${index}</td>
                                 <td>${st.name}</td>
@@ -3852,12 +4519,14 @@
                                 <td style="font-size:10px; line-height:1.2;">${feedbackText}</td>
                             </tr>
                         `;
-                        index++;
+                            index++;
+                        });
+
+                        document
+                            .querySelector("#print-section")
+                            .insertAdjacentHTML("beforeend", statsHtml);
+                        window.print();
                     });
-            
-                    document.querySelector("#print-section").insertAdjacentHTML("beforeend", statsHtml);
-                    window.print();
-                });
             }
 
             function printGrades() {
@@ -4239,18 +4908,17 @@
                 dataCap.videos.forEach((vid, vIdx) => {
                     let preguntasHtml = "";
 
-                    // MEZCLA DE PREGUNTAS
-                    let customQs =
+                    // 🔑 EVALUAMOS SI HAY PREGUNTAS PERSONALIZADAS
+                    let preguntasAMostrar = vid.preguntas;
+                    if (
                         classroomConfig.customQuestions &&
                         classroomConfig.customQuestions[vid.id]
-                            ? classroomConfig.customQuestions[vid.id]
-                            : [];
-                    let videoQuestionsToRender = [
-                        ...vid.preguntas,
-                        ...customQs,
-                    ];
+                    ) {
+                        preguntasAMostrar =
+                            classroomConfig.customQuestions[vid.id];
+                    }
 
-                    videoQuestionsToRender.forEach((q, qIdx) => {
+                    preguntasAMostrar.forEach((q, qIdx) => {
                         let ops = "";
                         q.opciones.forEach((op, optIdx) => {
                             const checked =
@@ -4335,17 +5003,17 @@
                 classroomConfig.chapters.forEach((chapId) => {
                     const dataCap = bancoPreguntas[chapId];
                     dataCap.videos.forEach((vid) => {
-                        let customQs =
+                        // 🔑 EVALUAMOS LAS PREGUNTAS PERSONALIZADAS
+                        let preguntasEvaluar = vid.preguntas;
+                        if (
                             classroomConfig.customQuestions &&
                             classroomConfig.customQuestions[vid.id]
-                                ? classroomConfig.customQuestions[vid.id]
-                                : [];
-                        let videoQuestionsToRender = [
-                            ...vid.preguntas,
-                            ...customQs,
-                        ];
+                        ) {
+                            preguntasEvaluar =
+                                classroomConfig.customQuestions[vid.id];
+                        }
 
-                        videoQuestionsToRender.forEach((q, qIdx) => {
+                        preguntasEvaluar.forEach((q, qIdx) => {
                             totalQ++;
                             const elegida =
                                 tempAnswers[vid.id] &&
@@ -4389,9 +5057,6 @@
                         currentStudent.score = nota20;
                         currentStudent.detalles = detallesFinales;
 
-                        // ==============================================
-                        // NUEVO: GUARDAR HISTORIAL ACUMULATIVO
-                        // ==============================================
                         guardarEnHistorialAcumulativo(detallesFinales, nota20);
 
                         const saved = JSON.parse(
@@ -4573,7 +5238,6 @@
                 }
 
                 if (studentAnswers.length === 0) {
-                    // Si no están en memoria, buscarlas en localStorage
                     const saved = JSON.parse(
                         localStorage.getItem("alumnoSala") || "{}",
                     );
@@ -4608,18 +5272,18 @@
                                     <source src="videos/${folderName}/${vid.id}.mp4" type="video/mp4">
                                 </video>
                             </div>
-                    `;
+                        `;
 
-                        let customQs =
-                            data.customQuestions && data.customQuestions[vid.id]
-                                ? data.customQuestions[vid.id]
-                                : [];
-                        let videoQuestionsToRender = [
-                            ...vid.preguntas,
-                            ...customQs,
-                        ];
+                        // 🔑 LEER PREGUNTAS PERSONALIZADAS SI EXISTEN
+                        let preguntasMostrar = vid.preguntas;
+                        if (
+                            data.customQuestions &&
+                            data.customQuestions[vid.id]
+                        ) {
+                            preguntasMostrar = data.customQuestions[vid.id];
+                        }
 
-                        videoQuestionsToRender.forEach((q, qIdx) => {
+                        preguntasMostrar.forEach((q, qIdx) => {
                             // 2. BUSCAR LA RESPUESTA DEL ALUMNO PARA ESTA PREGUNTA
                             let ans = studentAnswers.find(
                                 (a) => a.preguntaTexto === q.pregunta,
@@ -4649,7 +5313,6 @@
                                     optIdx === elegida &&
                                     elegida === q.correcta
                                 ) {
-                                    // Si el alumno eligió la correcta, mostramos el badge verde de "Tu respuesta"
                                     style +=
                                         " background:#dcfce7; color:#166534; font-weight:bold; border: 1px solid #86efac;";
                                     badge =
@@ -4665,8 +5328,7 @@
                             </div>`
                                 : "";
 
-                            // Color del borde izquierdo según si acertó o falló
-                            let borderColor = "#64748b"; // Gris por defecto (sin respuesta)
+                            let borderColor = "#64748b";
                             if (ans) {
                                 borderColor = ans.esCorrecta
                                     ? "#059669"
@@ -4832,47 +5494,68 @@
             function openHistorialView() {
                 const user = auth.currentUser;
                 if (!user) return switchView("view-teacher-login", true);
-            
+
                 // 1. Obtenemos las clases que pertenecen a este docente
-                db.ref("clases").orderByChild("ownerUid").equalTo(user.uid).once("value").then((clasesSnap) => {
-                    const clasesPermitidas = [];
-                    const nombresClases = [];
-                    clasesSnap.forEach(child => {
-                        const c = child.val();
-                        clasesPermitidas.push(child.key);
-                        nombresClases.push(c.className);
-                    });
-            
-                    if (clasesPermitidas.length === 0) {
-                        alert("No tienes clases creadas aún.");
-                        return switchView("view-teacher-dashboard", true);
-                    }
-            
-                    // 2. Cargamos el historial
-                    db.ref("historial_evaluaciones").once("value").then((snap) => {
-                        const data = snap.val() || {};
-                        historialData = [];
-            
-                        Object.values(data).forEach((evalObj) => {
-                            const meta = evalObj.meta || {};
-                            // 🔑 FILTRO: Solo agregamos si la clase está en nuestras clases permitidas
-                            if (clasesPermitidas.includes(meta.clase.toLowerCase()) || nombresClases.includes(meta.clase)) {
-                                const respuestas = evalObj.respuestas ? Object.values(evalObj.respuestas) : [];
-                                respuestas.forEach(r => historialData.push({ ...meta, ...r }));
-                            }
+                db.ref("clases")
+                    .orderByChild("ownerUid")
+                    .equalTo(user.uid)
+                    .once("value")
+                    .then((clasesSnap) => {
+                        const clasesPermitidas = [];
+                        const nombresClases = [];
+                        clasesSnap.forEach((child) => {
+                            const c = child.val();
+                            clasesPermitidas.push(child.key);
+                            nombresClases.push(c.className);
                         });
-            
-                        // 3. Llenar el selector de clases SOLO con las clases de este docente
-                        const selectorClase = document.getElementById("historial-filtro-clase");
-                        selectorClase.innerHTML = '<option value="">Todas mis clases</option>';
-                        nombresClases.forEach(c => {
-                            selectorClase.innerHTML += `<option value="${c}">${c}</option>`;
-                        });
-            
-                        renderHistorialTable();
-                        switchView("view-historial", true);
+
+                        if (clasesPermitidas.length === 0) {
+                            alert("No tienes clases creadas aún.");
+                            return switchView("view-teacher-dashboard", true);
+                        }
+
+                        // 2. Cargamos el historial
+                        db.ref("historial_evaluaciones")
+                            .once("value")
+                            .then((snap) => {
+                                const data = snap.val() || {};
+                                historialData = [];
+
+                                Object.values(data).forEach((evalObj) => {
+                                    const meta = evalObj.meta || {};
+                                    // 🔑 FILTRO: Solo agregamos si la clase está en nuestras clases permitidas
+                                    if (
+                                        clasesPermitidas.includes(
+                                            meta.clase.toLowerCase(),
+                                        ) ||
+                                        nombresClases.includes(meta.clase)
+                                    ) {
+                                        const respuestas = evalObj.respuestas
+                                            ? Object.values(evalObj.respuestas)
+                                            : [];
+                                        respuestas.forEach((r) =>
+                                            historialData.push({
+                                                ...meta,
+                                                ...r,
+                                            }),
+                                        );
+                                    }
+                                });
+
+                                // 3. Llenar el selector de clases SOLO con las clases de este docente
+                                const selectorClase = document.getElementById(
+                                    "historial-filtro-clase",
+                                );
+                                selectorClase.innerHTML =
+                                    '<option value="">Todas mis clases</option>';
+                                nombresClases.forEach((c) => {
+                                    selectorClase.innerHTML += `<option value="${c}">${c}</option>`;
+                                });
+
+                                renderHistorialTable();
+                                switchView("view-historial", true);
+                            });
                     });
-                });
             }
 
             function renderHistorialTable() {
@@ -4987,66 +5670,112 @@
             }
 
             function exportarHistorialCSV() {
-                if (historialData.length === 0) return alert("No hay datos para exportar.");
-            
-                const filtroClase = document.getElementById("historial-filtro-clase").value;
-                const filtroCapitulo = document.getElementById("historial-filtro-capitulo").value;
-            
+                if (historialData.length === 0)
+                    return alert("No hay datos para exportar.");
+
+                const filtroClase = document.getElementById(
+                    "historial-filtro-clase",
+                ).value;
+                const filtroCapitulo = document.getElementById(
+                    "historial-filtro-capitulo",
+                ).value;
+
                 let filtrados = historialData.filter((h) => {
                     if (filtroClase && h.clase !== filtroClase) return false;
-                    if (filtroCapitulo && !String(h.capitulos_evaluados || "").includes(filtroCapitulo)) return false;
+                    if (
+                        filtroCapitulo &&
+                        !String(h.capitulos_evaluados || "").includes(
+                            filtroCapitulo,
+                        )
+                    )
+                        return false;
                     return true;
                 });
-            
-                if (filtrados.length === 0) return alert("No hay datos con los filtros seleccionados.");
-            
+
+                if (filtrados.length === 0)
+                    return alert("No hay datos con los filtros seleccionados.");
+
                 const columnas = Object.keys(filtrados[0]);
                 let csvContent = "\ufeff";
                 csvContent += columnas.join(",") + "\n";
-            
-                filtrados.forEach(row => {
-                    csvContent += columnas.map(c => `"${(row[c] || "").toString().replace(/"/g, '""')}"`).join(",") + "\n";
+
+                filtrados.forEach((row) => {
+                    csvContent +=
+                        columnas
+                            .map(
+                                (c) =>
+                                    `"${(row[c] || "").toString().replace(/"/g, '""')}"`,
+                            )
+                            .join(",") + "\n";
                 });
-            
-                const blob = new Blob([csvContent], { type: "text/csv;charset=utf-8;" });
+
+                const blob = new Blob([csvContent], {
+                    type: "text/csv;charset=utf-8;",
+                });
                 const link = document.createElement("a");
                 const url = URL.createObjectURL(blob);
-                
+
                 // 🔑 Nombre dinámico
                 const fecha = new Date().toISOString().slice(0, 10);
-                const nombreClase = filtroClase ? filtroClase.replace(/\s+/g, '_') : 'Todas';
-                const nombreDocente = classroomConfig ? classroomConfig.teacherName.replace(/\s+/g, '_') : 'Docente';
-                
+                const nombreClase = filtroClase
+                    ? filtroClase.replace(/\s+/g, "_")
+                    : "Todas";
+                const nombreDocente = classroomConfig
+                    ? classroomConfig.teacherName.replace(/\s+/g, "_")
+                    : "Docente";
+
                 link.setAttribute("href", url);
-                link.setAttribute("download", `Historial_${nombreClase}_${nombreDocente}_${fecha}.csv`);
+                link.setAttribute(
+                    "download",
+                    `Historial_${nombreClase}_${nombreDocente}_${fecha}.csv`,
+                );
                 document.body.appendChild(link);
                 link.click();
                 document.body.removeChild(link);
             }
-            
+
             function exportarHistorialExcel() {
-                if (historialData.length === 0) return alert("No hay datos para exportar.");
-            
-                const filtroClase = document.getElementById("historial-filtro-clase").value;
-                const filtroCapitulo = document.getElementById("historial-filtro-capitulo").value;
-            
+                if (historialData.length === 0)
+                    return alert("No hay datos para exportar.");
+
+                const filtroClase = document.getElementById(
+                    "historial-filtro-clase",
+                ).value;
+                const filtroCapitulo = document.getElementById(
+                    "historial-filtro-capitulo",
+                ).value;
+
                 let filtrados = historialData.filter((h) => {
                     if (filtroClase && h.clase !== filtroClase) return false;
-                    if (filtroCapitulo && !String(h.capitulos_evaluados || "").includes(filtroCapitulo)) return false;
+                    if (
+                        filtroCapitulo &&
+                        !String(h.capitulos_evaluados || "").includes(
+                            filtroCapitulo,
+                        )
+                    )
+                        return false;
                     return true;
                 });
-            
-                if (filtrados.length === 0) return alert("No hay datos con los filtros seleccionados.");
-            
+
+                if (filtrados.length === 0)
+                    return alert("No hay datos con los filtros seleccionados.");
+
                 const ws = XLSX.utils.json_to_sheet(filtrados);
                 const wb = XLSX.utils.book_new();
                 XLSX.utils.book_append_sheet(wb, ws, "Historial");
-            
+
                 const fecha = new Date().toISOString().slice(0, 10);
-                const nombreClase = filtroClase ? filtroClase.replace(/\s+/g, '_') : 'Todas';
-                const nombreDocente = classroomConfig ? classroomConfig.teacherName.replace(/\s+/g, '_') : 'Docente';
-            
-                XLSX.writeFile(wb, `Historial_${nombreClase}_${nombreDocente}_${fecha}.xlsx`);
+                const nombreClase = filtroClase
+                    ? filtroClase.replace(/\s+/g, "_")
+                    : "Todas";
+                const nombreDocente = classroomConfig
+                    ? classroomConfig.teacherName.replace(/\s+/g, "_")
+                    : "Docente";
+
+                XLSX.writeFile(
+                    wb,
+                    `Historial_${nombreClase}_${nombreDocente}_${fecha}.xlsx`,
+                );
             }
 
             // ============================================================
@@ -5352,32 +6081,56 @@
             }
 
             function adminDeleteHistorialClase(nombreClase) {
-                if (!confirm(`⚠️ ¿Estás seguro de eliminar TODO el historial de evaluaciones de la clase "${nombreClase}"?\n\nEsta acción no se puede deshacer.`)) return;
-            
-                db.ref("historial_evaluaciones").once("value").then((snap) => {
-                    const data = snap.val() || {};
-                    const promesas = [];
-            
-                    Object.entries(data).forEach(([idEval, evalObj]) => {
-                        if (evalObj.meta && evalObj.meta.clase === nombreClase) {
-                            promesas.push(db.ref("historial_evaluaciones/" + idEval).remove());
-                        }
-                    });
-            
-                    if (promesas.length === 0) {
-                        return alert("No se encontraron registros de evaluación para esta clase.");
-                    }
-            
-                    Promise.all(promesas)
-                        .then(() => {
-                            alert(`✅ Se eliminaron ${promesas.length} evaluaciones de la clase "${nombreClase}".`);
-                            // Refrescar el historial si está abierto
-                            if (document.getElementById("view-admin-dashboard").classList.contains("active")) {
-                                adminSwitchTab("salas"); // Recarga la pestaña
+                if (
+                    !confirm(
+                        `⚠️ ¿Estás seguro de eliminar TODO el historial de evaluaciones de la clase "${nombreClase}"?\n\nEsta acción no se puede deshacer.`,
+                    )
+                )
+                    return;
+
+                db.ref("historial_evaluaciones")
+                    .once("value")
+                    .then((snap) => {
+                        const data = snap.val() || {};
+                        const promesas = [];
+
+                        Object.entries(data).forEach(([idEval, evalObj]) => {
+                            if (
+                                evalObj.meta &&
+                                evalObj.meta.clase === nombreClase
+                            ) {
+                                promesas.push(
+                                    db
+                                        .ref("historial_evaluaciones/" + idEval)
+                                        .remove(),
+                                );
                             }
-                        })
-                        .catch(err => alert("❌ Error al borrar: " + err.message));
-                });
+                        });
+
+                        if (promesas.length === 0) {
+                            return alert(
+                                "No se encontraron registros de evaluación para esta clase.",
+                            );
+                        }
+
+                        Promise.all(promesas)
+                            .then(() => {
+                                alert(
+                                    `✅ Se eliminaron ${promesas.length} evaluaciones de la clase "${nombreClase}".`,
+                                );
+                                // Refrescar el historial si está abierto
+                                if (
+                                    document
+                                        .getElementById("view-admin-dashboard")
+                                        .classList.contains("active")
+                                ) {
+                                    adminSwitchTab("salas"); // Recarga la pestaña
+                                }
+                            })
+                            .catch((err) =>
+                                alert("❌ Error al borrar: " + err.message),
+                            );
+                    });
             }
 
             // ---------- HISTORIAL GLOBAL ----------
@@ -5582,38 +6335,49 @@
             }
 
             function adminVerDetalleEval(idEval) {
-                const filas = adminHistorialData.filter(
-                    (h) => h.idEval === idEval,
-                );
+                const filas = adminHistorialData.filter(h => h.idEval === idEval);
                 if (filas.length === 0) return alert("Sin detalle.");
                 const meta = adminEvaluacionesMap[idEval];
-
+            
                 let html = `<h3 style="margin:0 0 0.5rem 0; color:var(--accent-teacher);">${meta.nombre_alumno || "—"} — ${meta.codigo_alumno || "—"}</h3>
                     <p style="margin:0 0 1rem 0; color:var(--text-muted); font-size:0.85rem;">
                         Clase: <b>${meta.clase || "—"}</b> · Nota: <b>${meta.nota_final || "—"}/20</b> · Aciertos: <b>${meta.correctas || 0}/${meta.total_preguntas || 0}</b><br>
                         Capítulos: ${meta.capitulos_evaluados || "—"} · Fecha: ${meta.timestamp ? new Date(meta.timestamp).toLocaleString() : "—"}
                     </p>`;
-
+            
                 filas.forEach((r, i) => {
-                    const color = r.es_correcta
-                        ? "#dcfce7"
-                        : r.respuesta_alumno === "BLANCO"
-                          ? "#f1f5f9"
-                          : "#fee2e2";
-                    html += `<div style="margin-bottom:0.8rem; padding:0.8rem; background:${color}; border-radius:6px; border-left:4px solid ${r.es_correcta ? "#059669" : "#ef4444"};">
-                        <p style="margin:0 0 0.3rem 0; font-weight:600; font-size:0.9rem;">P${r.indice_pregunta}: ${r.pregunta}</p>
-                        <div style="font-size:0.8rem;">
+                    // 🔑 Usamos colores basados en variables CSS para que se adapten al modo oscuro
+                    // Si es incorrecta, usamos un fondo rojizo oscuro y borde rojo.
+                    // Si es correcta, un fondo verdoso oscuro y borde verde.
+                    // Si es blanco, un fondo neutro.
+                    let bgColor = "var(--panel-alt)";
+                    let borderColor = "var(--border-strong)";
+                    let textColor = "var(--text-main)";
+            
+                    if (r.respuesta_alumno === "BLANCO") {
+                        bgColor = "var(--panel-bg)";
+                    } else if (r.es_correcta) {
+                        // Colores adaptados para modo claro y oscuro
+                        bgColor = document.body.classList.contains("theme-dark-purple") || document.body.classList.contains("theme-dark-gray") ? "rgba(16, 185, 129, 0.15)" : "#dcfce7";
+                        borderColor = "#059669";
+                    } else {
+                        // Colores adaptados para modo claro y oscuro
+                        bgColor = document.body.classList.contains("theme-dark-purple") || document.body.classList.contains("theme-dark-gray") ? "rgba(239, 68, 68, 0.15)" : "#fee2e2";
+                        borderColor = "#ef4444";
+                    }
+            
+                    html += `<div style="margin-bottom:0.8rem; padding:1rem; background:${bgColor}; border-radius:8px; border-left:4px solid ${borderColor}; color: ${textColor};">
+                        <p style="margin:0 0 0.5rem 0; font-weight:600; font-size:0.95rem;">P${r.indice_pregunta}: ${r.pregunta}</p>
+                        <div style="font-size:0.85rem; margin-bottom: 0.5rem;">
                             <b>Alumno:</b> ${r.respuesta_alumno} · <b>Correcta:</b> ${r.respuesta_correcta} · ${r.es_correcta ? "✅" : "❌"}
                         </div>
-                        ${r.justificacion ? `<div style="margin-top:0.4rem; font-size:0.8rem; color:#1e3a8a;">💡 ${r.justificacion}</div>` : ""}
+                        ${r.justificacion ? `<div style="margin-top:0.5rem; font-size:0.85rem; padding: 0.6rem; background: var(--panel-bg); border-radius: 4px;"><b>💡 Sustentación:</b> ${r.justificacion}</div>` : ""}
                     </div>`;
                 });
-
-                document.getElementById("modal-student-title").innerText =
-                    "Detalle de Evaluación";
+            
+                document.getElementById("modal-student-title").innerText = "Detalle de Evaluación";
                 document.getElementById("modal-student-body").innerHTML = html;
-                document.getElementById("student-detail-modal").style.display =
-                    "flex";
+                document.getElementById("student-detail-modal").style.display = "flex";
             }
 
             // ---------- EXPORTACIÓN COMPLETA (SOLO ADMIN) ----------
@@ -5728,5 +6492,160 @@
                 };
             })();
         </script>
+
+        <!-- MODAL PARA CREAR/EDITAR PREGUNTA (DOCENTE) -->
+        <div id="question-editor-modal" class="modal-overlay">
+            <div class="modal-content" style="max-width: 700px">
+                <div
+                    style="
+                        display: flex;
+                        justify-content: space-between;
+                        border-bottom: 1px solid var(--border-soft);
+                        padding-bottom: 1rem;
+                        margin-bottom: 1rem;
+                    "
+                >
+                    <h3
+                        id="q-modal-title"
+                        style="margin: 0; color: var(--accent-teacher)"
+                    >
+                        Nueva Pregunta
+                    </h3>
+                    <button
+                        onclick="
+                            document.getElementById(
+                                'question-editor-modal',
+                            ).style.display = 'none'
+                        "
+                        style="
+                            background: none;
+                            border: none;
+                            font-size: 1.5rem;
+                            cursor: pointer;
+                            color: var(--text-main);
+                        "
+                    >
+                        ✕
+                    </button>
+                </div>
+
+                <div class="form-field" style="margin-bottom: 1rem">
+                    <label>Enunciado de la pregunta</label>
+                    <textarea
+                        id="q-modal-text"
+                        rows="3"
+                        style="
+                            width: 100%;
+                            padding: 0.8rem;
+                            border-radius: 8px;
+                            border: 1.5px solid var(--border-strong);
+                            background: var(--panel-bg);
+                            color: var(--text-main);
+                        "
+                    ></textarea>
+                </div>
+
+                <div class="form-grid" style="gap: 1rem; margin-bottom: 1rem">
+                    <div class="form-field">
+                        <label>Opción A</label
+                        ><input
+                            type="text"
+                            id="q-modal-a"
+                            style="
+                                padding: 0.8rem;
+                                border-radius: 8px;
+                                border: 1.5px solid var(--border-strong);
+                                background: var(--panel-bg);
+                                color: var(--text-main);
+                            "
+                        />
+                    </div>
+                    <div class="form-field">
+                        <label>Opción B</label
+                        ><input
+                            type="text"
+                            id="q-modal-b"
+                            style="
+                                padding: 0.8rem;
+                                border-radius: 8px;
+                                border: 1.5px solid var(--border-strong);
+                                background: var(--panel-bg);
+                                color: var(--text-main);
+                            "
+                        />
+                    </div>
+                    <div class="form-field">
+                        <label>Opción C</label
+                        ><input
+                            type="text"
+                            id="q-modal-c"
+                            style="
+                                padding: 0.8rem;
+                                border-radius: 8px;
+                                border: 1.5px solid var(--border-strong);
+                                background: var(--panel-bg);
+                                color: var(--text-main);
+                            "
+                        />
+                    </div>
+                    <div class="form-field">
+                        <label>Opción D</label
+                        ><input
+                            type="text"
+                            id="q-modal-d"
+                            style="
+                                padding: 0.8rem;
+                                border-radius: 8px;
+                                border: 1.5px solid var(--border-strong);
+                                background: var(--panel-bg);
+                                color: var(--text-main);
+                            "
+                        />
+                    </div>
+                </div>
+
+                <div class="form-grid" style="gap: 1rem; margin-bottom: 1.5rem">
+                    <div class="form-field">
+                        <label>Respuesta Correcta</label>
+                        <select
+                            id="q-modal-correct"
+                            style="
+                                padding: 0.8rem;
+                                border-radius: 8px;
+                                border: 1.5px solid var(--border-strong);
+                                background: var(--panel-bg);
+                                color: var(--text-main);
+                            "
+                        >
+                            <option value="0">Opción A</option>
+                            <option value="1">Opción B</option>
+                            <option value="2">Opción C</option>
+                            <option value="3">Opción D</option>
+                        </select>
+                    </div>
+                    <div class="form-field">
+                        <label>Justificación / Sustentación</label>
+                        <input
+                            type="text"
+                            id="q-modal-just"
+                            style="
+                                padding: 0.8rem;
+                                border-radius: 8px;
+                                border: 1.5px solid var(--border-strong);
+                                background: var(--panel-bg);
+                                color: var(--text-main);
+                            "
+                        />
+                    </div>
+                </div>
+
+                <button
+                    class="btn btn-student"
+                    onclick="saveQuestionFromModal()"
+                >
+                    Guardar Pregunta
+                </button>
+            </div>
+        </div>
     </body>
 </html>
